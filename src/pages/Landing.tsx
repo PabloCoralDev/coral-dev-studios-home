@@ -37,7 +37,7 @@ export default function Landing() {
               University of Florida, with a background spanning hands-on engineering — an
               internship at <strong>Piper Aircraft</strong>, teaching CNC machining and DFMA
               principles at UF's Design &amp; Manufacturing Lab — and full-stack software
-              development. He currently also serves as Lead Ops Officer at{' '}
+              development. He served as CTO and subsequently COO of{' '}
               <strong>Knead</strong>, a quantitative trading platform, and founded{' '}
               <strong>Bike Bros Gainesville</strong>, a bicycle refurbishment business. Coral Dev
               Studios is where that same build-it-properly approach goes into software.
@@ -56,6 +56,14 @@ export default function Landing() {
               <p>
                 A calisthenics progress app — personalized skill trees, workout tracking, and a
                 leaderboard, built to make training measurable.
+              </p>
+              <span className="arrow">View project →</span>
+            </Link>
+            <Link to="/altus" className="work-card">
+              <h3>Altus</h3>
+              <p>
+                A piano practice tracker — it listens on-device to estimate how much of a
+                session was actual playing, then turns it into something you can share.
               </p>
               <span className="arrow">View project →</span>
             </Link>
